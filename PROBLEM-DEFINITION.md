@@ -1,0 +1,1 @@
+VERSION 1                                                                                                                                                        DESIGN A SEMIAUTOMATED RANGOLI BOT MACHINE IT SHOULD ONLY USE WHITE RANGOLI COLOUR AND NOT MUITIPLE COLOUR AND THE BUDGET OF THE MACHINE SHOULD BE 2000RS.
