@@ -9,7 +9,7 @@ Rangoli bot
 |Sl.NO|          Questions                                         |  Answer                                       |  Objective/Function/Constraints  |    
 |---- |------------------------------------------------------------|-----------------------------------------------|-----------------------------------                                 
 |  1. | What type of machine do you want semi automated/automated/ | I want semiautomated rangoli drawing machine  | Objective                        |
-      | mannual?                                                                                   
+|     | mannual?                                                                                                                                      |      
 |  2. | Do you want multiple colours to be used ?                  | No only white colour                          | Constraints                      |                                                                         
 |  3. | Do you want different design template?                     | yes , I want 2 design template                | Constraints                      |           
 |  4. | What should be the size of rangoli mahine?                 | It should be around 2x2 feet                  | Constraints                      |                          
