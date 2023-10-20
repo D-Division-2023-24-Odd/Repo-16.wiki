@@ -2,7 +2,7 @@
 |---- |------------------------------------------------------------------------------------------------------------------------------------------------                                 
 |  1. | What type of machine do you want semi automated/automated/ |I want semiautomated rangoli drawing machine |
         mannual?                                                                                                                                                         
-|  2. |                              |                            |                            |                                                                     
+|  2. |                                                                                        |                            |                            |                                                                     
 |  3. |                             |                     |                            |            
 |  4. |                                  |                   |                              |                   
 |  5. |              |       |                          |                                
