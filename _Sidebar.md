@@ -1,7 +1,7 @@
-  |Sl.NO|          Questions                  |  Answer                           |  Objective/Function/Constraints       
-|---- |--------------------------------------------------------------------|---------------------------------|---------------------------------------|                                      
-|  1. | What type of machine do you want semi |
-        automated/automated/mannual?                                                                                                                                                         
+  |Sl.NO|          Questions                                       |  Answer                                     |  Objective/Function/Constraints       
+|---- |------------------------------------------------------------------------------------------------------------------------------------------------                                 
+|  1. | What type of machine do you want semi automated/automated/ |I want semiautomated rangoli drawing machine |
+        mannual?                                                                                                                                                         
 |  2. |                              |                            |                            |                                                                     
 |  3. |                             |                     |                            |            
 |  4. |                                  |                   |                              |                   
