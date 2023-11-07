@@ -2,7 +2,7 @@
  ---------------------------------------
 | objective | weights|
 |------------|----------
-| sensor     |        |
+| storage    |        |
 | storage    |        |
 | indicator  |        |
 | motion  |  |        | 
@@ -21,8 +21,7 @@ Task2 Write pugh chart for the 4 alternative designs shown in figures
 
  design
 ----------
-![image](https://github.com/D-Division-2023-24-Odd/Repo-15/assets/146377448/ac834f43-b2e6-4f3b-a972-2fa38e22a883)
-
+![image](https://github.com/D-Division-2023-24-Odd/Repo-16/assets/146849214/092abcd0-7c86-4917-bc48-4ba6701f108b)
 
 
 Task3 justification for the scores given
