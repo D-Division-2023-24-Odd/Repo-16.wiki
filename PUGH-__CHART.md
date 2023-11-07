@@ -21,7 +21,9 @@ Task2 Write pugh chart for the 4 alternative designs shown in figures
 
  design
 ----------
-![image](https://github.com/D-Division-2023-24-Odd/Repo-15/assets/146377448/ac834f43-b2e6-4f3b-a972-2fa38e22a883)
+![image](https://github.com/D-Division-2023-24-Odd/Repo-16/assets/146849214/1b43abb6-a34d-4eb2-8796-fddd3d44c7bb)
+![image](https://github.com/D-Division-2023-24-Odd/Repo-16/assets/146849214/a671cb9d-b1c0-4163-b2a5-d7a9eac045e2)
+![image](https://github.com/D-Division-2023-24-Odd/Repo-16/assets/146849214/eeb854ad-f619-4acf-ae96-4ff0221ae983)
 
 
 
