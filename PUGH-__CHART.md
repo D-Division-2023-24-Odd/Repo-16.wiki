@@ -11,7 +11,23 @@ Task2 Write pugh chart for the 4 alternative designs shown in figures
 ---------------------------------------------------------------------
 |design objective | weights | design1 | design2 | design3 | design4 |
 |-----------------|---------|---------|---------|---------|---------|
-|storage          |         |         |            |          |         |
+|storage          |       <html>
+<body>
+<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
+
+8 | DATUM | "+" | "+++" | "++"
+-- | -- | -- | -- | --
+7 | DATUM | "--" | "++" | "+"
+5 | DATUM | "-" | "--" | "+++"
+3 | DATUM | "--" | "+" | "++"
+  |   |   |   |  
+  |   | 1 | 6 | 8
+  |   | -5 | -2 | 0
+  |   | -4 | 4 | 8
+
+<!--EndFragment-->
+</body>
+</html>  |         |            |          |         |
 |indication       |         |         |           |        |           |
 |motion           |         |         |          |         |        |
 |power      |         |         |          |         |        |
