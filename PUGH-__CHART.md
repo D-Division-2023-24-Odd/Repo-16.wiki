@@ -29,8 +29,8 @@ Task3 justification for the scores given
 ----------------------------------------
 | design no | objective | score allocated | justification for the score |
 |-----------|-----------|-----------------|-----------------------------|
-|1          |            |           |                             |
-|           |ee |                |                             |
+|1          |         |           |                             |
+|           | |             |                             |
 |           |                |                             |
 |           ||                |                             |
 |           |   |                 |                             |
