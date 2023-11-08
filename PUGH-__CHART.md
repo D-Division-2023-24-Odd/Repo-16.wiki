@@ -31,7 +31,7 @@ Task3 justification for the scores given
 |           |portability |                |                             |
 |           |maintainence|                |                             |
 |           |cost       |                 |                             |
-|2         |power consumation|           |                             |
+|2          |power consumation|           |                             |
 |           |easy to use |                |                             |
 |           |portability |                |                             |
 |           |maintainence|                |                             |
