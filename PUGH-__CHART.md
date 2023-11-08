@@ -30,18 +30,18 @@ Task3 justification for the scores given
 |           |power      | DATUM           | DATUM                       |
 |           |portability | DATUM          | DATUM                       |
 |           |indication | DATUM           | DATUM                       |
-|2          |storage     | 8          |                             |
-|           |power      |  6              |                             |
-|           |portability | 7               |                             |
-|           |indication|   2             |                             |
-|3          |storage     | 7          |                             |
-|           |power       | 6               |                             |
-|           |portability | 6               |                             |
-|           |indication |  2              |                             |
-|4          |storage     | 7          |                             |
-|           |power       | 9              |                             |
-|           |portability | 4               |                             |
-|           |indication |  7              |                              |         
+|2          |storage     | 8          |  easy to store                           |
+|           |power      |  6              |power consumption is modrate                             |
+|           |portability | 7               |comparatively portable is hard                             |
+|           |indication|   2             |indication is hard                             |
+|3          |storage     | 7          |easy to store                              |
+|           |power       | 6               |power consumption is modrate                             |
+|           |portability | 6               | easily portable                            |
+|           |indication |  2              |indication is hard                             |
+|4          |storage     | 7          |easy to store                              |
+|           |power       | 9              |power consumption is less                             |
+|           |portability | 4               | easily portable                            |
+|           |indication |  7              |indication is easy                              |         
 
 
 
