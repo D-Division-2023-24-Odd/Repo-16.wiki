@@ -30,18 +30,18 @@ Task3 justification for the scores given
 |           |power      | DATUM           | DATUM                       |
 |           |portability | DATUM          | DATUM                       |
 |           |indication | DATUM           | DATUM                       |
-|2          |storage     |           |                             |
-|           |power      |                |                             |
-|           |portability |                |                             |
-|           |indication|                |                             |
-|3          |storage     |           |                             |
-|           |power       |                |                             |
-|           |portability |                |                             |
-|           |indication |                |                             |
-|4          |storage     |           |                             |
-|           |power       |                |                             |
-|           |portability |                |                             |
-|           |indication |                |                              |         
+|2          |storage     | 8          |                             |
+|           |power      |  6              |                             |
+|           |portability | 7               |                             |
+|           |indication|   2             |                             |
+|3          |storage     | 7          |                             |
+|           |power       | 6               |                             |
+|           |portability | 6               |                             |
+|           |indication |  2              |                             |
+|4          |storage     | 7          |                             |
+|           |power       | 9              |                             |
+|           |portability | 4               |                             |
+|           |indication |  7              |                              |         
 
 
 
