@@ -26,10 +26,10 @@ Task3 justification for the scores given
 ----------------------------------------
 | design no | objective | score allocated | justification for the score |
 |-----------|-----------|-----------------|-----------------------------|
-|1          |storage    |                |                             |
-|           |power      |                |                             |
-|           |portability |                |                             |
-|           |indication |                |                             |
+|1          |storage    | DATUM           | DATUM                       |
+|           |power      | DATUM           | DATUM                       |
+|           |portability | DATUM          | DATUM                       |
+|           |indication | DATUM           | DATUM                       |
 |2          |storage     |           |                             |
 |           |power      |                |                             |
 |           |portability |                |                             |
