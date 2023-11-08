@@ -11,10 +11,10 @@ Task2 Write pugh chart for the 4 alternative designs shown in figures
 ---------------------------------------------------------------------
 |design objective | weights | design1 | design2 | design3 | design4 |
 |-----------------|---------|---------|---------|---------|---------|
-|storage          |  8       |         |         |         |         |
-|power            |  7       |         |         |         |         |
-|potrabilty       |  5       |         |         |         |         |
-|indication       |  3       |         |         |         |         |
+|storage          |  8      |   DATUM |   "+"   |  "+++"  | "++"    |
+|power            |  7      |   DATUM |  "--"   |   "++"  | "+"     |
+|potrabilty       |  5      |   DATUM |   "-"   |   "--"  | "+++"   |
+|indication       |  3      |   DATUM |  "--"   |  "+"    |  "++"   |
 
 
  design
