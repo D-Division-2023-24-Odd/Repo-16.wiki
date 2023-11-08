@@ -2,21 +2,19 @@
  ---------------------------------------
 | objective | weights|
 |------------|----------
-| storage    |        |
-| storage    |        |
-| indicator  |        |
-| motion  |  |        | 
-| gripping   |        |
+| storage    |  8     |
+| power      |  7     |
+| potrabilty |  5     |
+|indication  |  3     |         
 
 Task2 Write pugh chart for the 4 alternative designs shown in figures 
 ---------------------------------------------------------------------
 |design objective | weights | design1 | design2 | design3 | design4 |
 |-----------------|---------|---------|---------|---------|---------|
-|sensor           |         |         |           |         |        |
-|storage          |         |         |            |          |         |
-|indicator        |         |         |           |        |           |
-|motion           |         |         |          |         |        |
-|gripping         |         |         |          |         |        |
+|storage          |         |         |         |         |         |
+|power            |         |         |         |         |         |
+|potrabilty       |         |         |         |         |         |
+|indication       |         |         |         |         |         |
 
 
  design
