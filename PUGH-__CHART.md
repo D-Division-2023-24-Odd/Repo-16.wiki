@@ -45,4 +45,40 @@ Task3 justification for the scores given
 |           |easy to use |                |                             |
 |           |portability |                |                             |
 |           |maintainence|                |                             |
-|           |cost       |                 |                             |                  
+|           |cost       |                 |                             |         
+
+
+
+
+
+
+<html>
+<body>
+<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
+
+Design No. | Objective | Score Allocated | Justification for the Score
+-- | -- | -- | --
+1 | storage | DATUM | DATUM
+power | DATUM | DATUM
+poratblity | DATUM | DATUM
+indication | DATUM | DATUM
+  |   |  
+2 | storage | 8 | easy to store
+power | 6 | power consumption is modrate
+portablity | 7 | comparatively portable is hard
+indication | 2 | indication is hard
+  |   |  
+3 | storage | 7 | easy to store
+power | 6 | power consumption is moderate
+portablity | 6 | easily portable
+indication | 2 | indication is hard
+  |   |  
+4 | storage | 7 | easy to store
+power | 9 | power consuption is less
+poratblity | 4 | easily portable
+indication | 7 | indication is easy
+  |   |  
+
+<!--EndFragment-->
+</body>
+</html>         
