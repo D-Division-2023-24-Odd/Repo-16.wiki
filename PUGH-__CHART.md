@@ -26,59 +26,25 @@ Task3 justification for the scores given
 ----------------------------------------
 | design no | objective | score allocated | justification for the score |
 |-----------|-----------|-----------------|-----------------------------|
-|1          |power consumation|           |                             |
-|           |easy to use |                |                             |
+|1          |storage    |                |                             |
+|           |power      |                |                             |
 |           |portability |                |                             |
-|           |maintainence|                |                             |
-|           |cost       |                 |                             |
-|2          |power consumation|           |                             |
-|           |easy to use |                |                             |
+|           |indication |                |                             |
+|2          |storage     |           |                             |
+|           |power      |                |                             |
 |           |portability |                |                             |
-|           |maintainence|                |                             |
-|           |cost       |                 |                             |
-|3          |power consumation|           |                             |
-|           |easy to use |                |                             |
+|           |indication|                |                             |
+|3          |storage     |           |                             |
+|           |power       |                |                             |
 |           |portability |                |                             |
-|           |maintainence|                |                             |
-|           |cost       |                 |                             |
-|4          |power consumation|           |                             |
-|           |easy to use |                |                             |
+|           |indication |                |                             |
+|4          |storage     |           |                             |
+|           |power       |                |                             |
 |           |portability |                |                             |
-|           |maintainence|                |                             |
-|           |cost       |                 |                             |         
+|           |indication |                |                              |         
 
 
 
 
 
 
-<html>
-<body>
-<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
-
-Design No. | Objective | Score Allocated | Justification for the Score
--- | -- | -- | --
-1 | storage | DATUM | DATUM
-power | DATUM | DATUM
-poratblity | DATUM | DATUM
-indication | DATUM | DATUM
-  |   |  
-2 | storage | 8 | easy to store
-power | 6 | power consumption is modrate
-portablity | 7 | comparatively portable is hard
-indication | 2 | indication is hard
-  |   |  
-3 | storage | 7 | easy to store
-power | 6 | power consumption is moderate
-portablity | 6 | easily portable
-indication | 2 | indication is hard
-  |   |  
-4 | storage | 7 | easy to store
-power | 9 | power consuption is less
-poratblity | 4 | easily portable
-indication | 7 | indication is easy
-  |   |  
-
-<!--EndFragment-->
-</body>
-</html>         
