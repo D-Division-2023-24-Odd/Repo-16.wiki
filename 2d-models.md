@@ -16,5 +16,7 @@ RODESFFOR BODY
 
 STAND
 ![WhatsApp Image 2023-11-10 at 09 54 01_81d25075](https://github.com/D-Division-2023-24-Odd/Repo-16/assets/146439132/7b766a00-6898-4c33-bef3-b91fd25e858c)
+
+boe for store components
 ![WhatsApp Image 2023-11-10 at 09 54 01_bc6bb3c7](https://github.com/D-Division-2023-24-Odd/Repo-16/assets/146439132/bff348b8-9dc4-4d6b-96d0-9f58b3f37ce9)
-![WhatsApp Image 2023-11-10 at 09 54 01_6bc3e051](https://github.com/D-Division-2023-24-Odd/Repo-16/assets/146439132/187ef459-8be1-4fed-b64e-2b562cd17f60)
+
